@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speedopy"
+version = "0.1.0"
+description = "Zero-dependency performance measurement decorators for Python"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "AayushtheCoder01", email = "aayushkumarkumar1234@gmail.com"},
+]
+keywords = ["performance", "profiling", "benchmark", "decorator", "timing", "memory"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: System :: Benchmark",
+]
+
+[project.urls]
+Homepage = "https://github.com/AayushtheCoder01/speedopy"
+Repository = "https://github.com/AayushtheCoder01/speedopy"
+Issues = "https://github.com/AayushtheCoder01/speedopy/issues"
+
+[tool.setuptools.packages.find]
+include = ["speedopy*"]
