@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "speedopy"
-version = "0.1.0"
+version = "0.2.0"
 description = "Zero-dependency performance measurement decorators for Python"
 readme = "README.md"
 license = {text = "MIT"}
@@ -32,6 +32,9 @@ classifiers = [
 Homepage = "https://github.com/AayushtheCoder01/speedopy"
 Repository = "https://github.com/AayushtheCoder01/speedopy"
 Issues = "https://github.com/AayushtheCoder01/speedopy/issues"
+
+[project.scripts]
+speedopy = "speedopy.runner:main"
 
 [tool.setuptools.packages.find]
 include = ["speedopy*"]

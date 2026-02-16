@@ -9,7 +9,7 @@ Usage:
         ...
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from .decorators import (
     cpu_time,
@@ -22,6 +22,7 @@ from .decorators import (
     gc_stats,
     object_count,
 )
+from .runner import run_script
 
 __all__ = [
     "cpu_time",
@@ -33,4 +34,5 @@ __all__ = [
     "io_time",
     "gc_stats",
     "object_count",
+    "run_script",
 ]
